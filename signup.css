@@ -1,0 +1,191 @@
+/* Signup Page Background */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Signup page container styling (scoped) */
+.signup-container {
+    /* Use Bootstrap row's justify-content-center to center the column */
+    width: 100%;
+    padding-top: 40px;
+}
+
+/* Card Styling for single-column signup */
+.signup-card {
+    width: 500px;
+    max-width: 520px;
+    background: white;
+    padding: 40px;
+
+    border-radius: 14px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12);
+    animation: slideUp 0.45s ease-out;
+}
+
+/* Keep form element clean (no extra background) */
+#signupForm {
+    background: none;
+    padding: 0;
+    border: 0;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Heading Styling (scoped) */
+.signup-container h2 {
+    color:lightblue;
+    font-weight: bold;
+    font-size: 2rem;
+    margin-bottom: 30px !important;
+}
+
+/* Label Styling */
+.form-label {
+    color: #555;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* Input Fields Styling */
+.form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    background-color: #fff;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #aaa;
+}
+
+/* Button Styling */
+.btn-success {
+    background: linear-gradient(90deg, #5b7cf7 0%, #6ba3ff 100%);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(91, 124, 247, 0.4);
+} 
+
+.btn-success:active {
+    transform: translateY(0);
+}
+
+/* Message div styling */
+#message {
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+#message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+#message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Link styling (scoped) */
+.signup-container p {
+    color: white;
+    text-align: center;
+}
+
+.signup-container a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.signup-container a:hover {
+    color: #ffed4e;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .signup-card {
+        padding: 22px;
+        margin: 0 16px;
+    }
+
+    .signup-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Input focus animation */
+.form-control {
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25), inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar override for signup page */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand {
+    color: #667eea !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar .nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    margin-left: 15px;
+}
+
+.navbar .nav-link:hover {
+    color: #667eea !important;
+}

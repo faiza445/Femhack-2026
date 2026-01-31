@@ -1,0 +1,50 @@
+/* Template Images - Fixed Height and Width */
+#templates .col-md-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#templates .col-md-4 img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    max-height: 350px;
+    border-radius: 8px;
+}
+
+/* Navbar Header Styling */
+.navbar {
+    background-color: #007bff !important;
+}
+
+.navbar .navbar-brand {
+    color: white !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar .nav-link {
+    color: white !important;
+}
+
+.navbar .nav-link:hover {
+    color: #e0e0e0 !important;
+}
+
+#hero{
+    background-color:rgb(53, 18, 194);
+    color: rgb(103, 103, 228);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 40px 0;
+    text-align: center;
+
+}
+.text-center {
+    font-size: 3rem;
+    font-weight: bold;
+    color: blue;
+    padding-bottom: 30px;
+    
+
+}
